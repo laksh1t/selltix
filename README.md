@@ -1,8 +1,4 @@
-# Selltix
- 
-A full-stack event ticketing platform built to never oversell a seat.
- 
-Organizers create events and ticket tiers. Attendees book seats, pay with Razorpay, and receive QR-code tickets that are scanned at the door. The backend focuses on two correctness problems in ticketing: race-free inventory under concurrent load, and trustworthy payment confirmation.
+# Selltix - An Event Ticketing Platform
  
 **Stack:** Node.js, Express 5, PostgreSQL, Prisma, Zod, JWT, Razorpay, React 18, Vite
  
